@@ -1,4 +1,4 @@
-# Akce pro zahraniční studenty
+# Aplikace Akce pro zahraniční studenty týmu Brambory
 
 Všechny uvedené výstupy jsou součástí návrhu druhé semestrální práce zadané v rámci předmětu 4IT115 - Softwarové inženýrství. Předmětem práce je aplikace pro podporu Buddy systému na VŠE.
 
@@ -58,7 +58,7 @@ Všechny uvedené výstupy jsou součástí návrhu druhé semestrální práce 
 * Zadávat u účastníků, zda student za akci zaplatil
 
 
-## Členové týmu
+## Členové týmu Brambory
 
 * Anastasiia Bakhareva
 * Sameul Koyš
