@@ -69,8 +69,8 @@ Všechny uvedené výstupy jsou součástí návrhu druhé semestrální práce 
 
 ## Rozdělení úkolů
 
-* Anastasiia Bakhareva - Návrh UI a flow diagram, programátor
-* Samuel Koyš - Use case diagramy, programátor
-* Jan Mandík - Class diagramy a návrh databáze, programátor, CEO
-* Libor Zíka - CTO
-* Kristian Žurav - Wiki a programování, programátor
+* Anastasiia Bakhareva - Návrh UI a flow diagram, programování
+* Samuel Koyš - Use case diagramy, programování
+* Jan Mandík - Class diagram a návrh databáze, programování, vedoucí
+* Libor Zíka - Class diagram, programování
+* Kristian Žurav - Wiki a programování
