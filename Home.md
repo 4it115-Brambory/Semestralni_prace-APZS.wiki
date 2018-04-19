@@ -62,7 +62,7 @@ Všechny uvedené výstupy jsou součástí návrhu druhé semestrální práce 
 ## Členové týmu Brambory
 
 * Anastasiia Bakhareva
-* Sameul Koyš
+* Samuel Koyš
 * Jan Mandík
 * Libor Zíka
 * Kristian Žurav
@@ -70,7 +70,7 @@ Všechny uvedené výstupy jsou součástí návrhu druhé semestrální práce 
 ## Rozdělení úkolů
 
 * Anastasiia Bakhareva - Návrh UI a flow diagram, programátor
-* Sameul Koyš - Use case diagramy, programátor
+* Samuel Koyš - Use case diagramy, programátor
 * Jan Mandík - Class diagramy a návrh databáze, programátor, CEO
 * Libor Zíka - CTO
 * Kristian Žurav - Wiki a programování, programátor
