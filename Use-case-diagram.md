@@ -1,1 +1,1 @@
-![Use Case Diagram]( Semestralni_prace-APZS/usecasediagram.JPG )
+![Use Case Diagram](https://raw.githubusercontent.com/4it115-Brambory/Semestralni_prace-APZS/master/usecasediagram.JPG)
