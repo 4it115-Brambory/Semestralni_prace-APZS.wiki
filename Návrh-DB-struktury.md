@@ -1,1 +1,1 @@
-[Návrh DB struktury](https://github.com/4it115-Brambory/Semestralni_prace-APZS/blob/master/StrukturaDB.png)
+![Návrh DB struktury](https://github.com/4it115-Brambory/Semestralni_prace-APZS/blob/master/StrukturaDB.png)
