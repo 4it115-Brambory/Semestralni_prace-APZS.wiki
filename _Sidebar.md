@@ -7,5 +7,5 @@
 * [Class diagram](https://github.com/4it115-Brambory/Semestralni_prace-APZS/wiki/Class-diagram)
 * [Flowchart Diagram](https://github.com/4it115-Brambory/Semestralni_prace-APZS/wiki/Flowchart-Diagram)
 * [Návrh obrazovek](https://github.com/4it115-Brambory/Semestralni_prace-APZS/wiki/N%C3%A1vrh-obrazovek)
-* [Návrh DB struktury](https://github.com/4it115-Brambory/Semestralni_prace-APZS/wiki/StrukturaDB)
+* [Návrh DB struktury](https://github.com/4it115-Brambory/Semestralni_prace-APZS/blob/master/StrukturaDB.png)
 * [Týmová pravidla](https://github.com/4it115-Brambory/Semestralni_prace-APZS/wiki/T%C3%BDmov%C3%A1-pravidla)
